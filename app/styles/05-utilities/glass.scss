@@ -1,0 +1,17 @@
+/* ORJENA liquid glass */
+:root{--glass:rgba(255,255,255,.45);--edge:rgba(255,255,255,.85);--shade:rgba(60,45,70,.12);--navy:#17213c;--gold:#c5a466}
+body.site-header__bar,.s-product-card-entry,.store-footer{
+  background:var(--glass)!important;border:1px solid var(--edge);border-radius:28px;box-shadow:inset 0 1px 1px var(--edge),0 12px 36px var(--shade);
+  -webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%)}
+.site-header__bar{border-radius:40px}
+.s-product-card-entry{overflow:hidden;transition:transform .25s}
+.s-product-card-entry:hover{transform:translateY(-6px)}
+.btn,.s-button-element{border-radius:40px}
+.store-footer{background:var(--navy)!important;color:#f3ede3}
+body:has(.catalog-mode){
+  salla-add-product-button,salla-quick-buy,salla-installment,salla-cart-summary,salla-add-product-toast,salla-offer-modal,
+  .s-add-product-button-main,.s-cart-summary-wrapper,a[href$="/cart"],
+  .s-product-card-price,.s-product-card-sale-price,.s-product-card-starting-price,.price-wrapper,.total-price,
+  .starting-or-normal-price,.price_is_on_sale,.before-price,.item-regular-price,.item-original-price,.sticky-product-bar{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){.s-product-card-entry{transition:none}}
